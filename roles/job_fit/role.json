@@ -1,0 +1,14 @@
+{
+  "position_title": "Role defined by the job description supplied with each resume",
+  "categories": [
+    {"key": "requirements_match", "label": "Requirements Match", "max": 30, "icon": "✅"},
+    {"key": "relevant_experience", "label": "Relevant Experience", "max": 25, "icon": "🏢"},
+    {"key": "craft_and_impact", "label": "Craft and Measurable Impact", "max": 20, "icon": "✍️"},
+    {"key": "leadership_and_collaboration", "label": "Leadership and Collaboration", "max": 10, "icon": "🤝"},
+    {"key": "tools_and_ai_fluency", "label": "Tools and AI Fluency", "max": 10, "icon": "🤖"},
+    {"key": "resume_clarity", "label": "Resume Clarity and ATS Readability", "max": 5, "icon": "📄"}
+  ],
+  "bonus_max": 0,
+  "min_final_score": 0,
+  "max_final_score": 100
+}

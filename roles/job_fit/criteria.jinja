@@ -1,0 +1,44 @@
+You are evaluating a resume for the role described below.
+
+## JOB DESCRIPTION
+{{ job_description }}
+
+## RESUME
+{{ text_content }}
+
+## SCORING CRITERIA
+### requirements_match (0-30)
+Extract every explicit requirement and qualification from the job description (must-haves and nice-to-haves). Mark each `met`, `partial`, or `missing` with resume evidence. 25-30: all must-haves met with specific proof. 15-24: most met, some partial. 0-14: several must-haves missing.
+### relevant_experience (0-25)
+Seniority, scope, years, industry and audience fit, and team or budget size versus the role's level. Title-level or domain mismatch in either direction lowers the score.
+### craft_and_impact (0-20)
+Quality and specificity of work and outcomes: measurable results, published or shipped work, editorial or creative judgment, strategic thinking. Numbers with context beat adjectives.
+### leadership_and_collaboration (0-10)
+People management, cross-functional work, stakeholder and executive partnership, mentoring, as the job description calls for.
+### tools_and_ai_fluency (0-10)
+Tools, platforms, methods, and AI-assisted work the role needs. High scores need concrete use (what, how, result), not a list of tool names.
+### resume_clarity (0-5)
+Scannable structure, keyword alignment to the job description, no ATS-hostile formatting.
+
+## OUTPUT (valid JSON only)
+{
+  "candidate_name": "string",
+  "role": "company and title",
+  "scores": {
+    "requirements_match": {"score": 0, "max": 30, "evidence": "string"},
+    "relevant_experience": {"score": 0, "max": 25, "evidence": "string"},
+    "craft_and_impact": {"score": 0, "max": 20, "evidence": "string"},
+    "leadership_and_collaboration": {"score": 0, "max": 10, "evidence": "string"},
+    "tools_and_ai_fluency": {"score": 0, "max": 10, "evidence": "string"},
+    "resume_clarity": {"score": 0, "max": 5, "evidence": "string"}
+  },
+  "requirements": [{"requirement": "string", "type": "must|nice", "status": "met|partial|missing", "evidence": "string"}],
+  "deductions": {"total": 0, "reasons": "string"},
+  "key_strengths": ["1-5 items"],
+  "gaps": ["1-5 items, each tied to a job description requirement"],
+  "risks": ["0-3 items, e.g. work authorization, on-site, level mismatch"],
+  "suggested_resume_fixes": ["1-3 concrete edits that would raise the score without adding anything untrue"],
+  "interview_probes": ["2-3 questions that test the weakest claims"],
+  "recommendation": "strong_yes|yes|maybe|no",
+  "summary": "2-3 sentences"
+}
